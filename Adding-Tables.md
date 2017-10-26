@@ -1,4 +1,4 @@
-### Create A Table
+### Create a Table
 
 ```objective-c
 +(void)createStackBaseTableWithName:(NSString *)name columns:(NSArray<StackBaseColumn *> *)columns withCompletionBlock:(StackBaseTableCompletion) compBlock;
