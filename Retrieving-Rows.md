@@ -10,7 +10,8 @@
 
 **Example**
 ```objective-c
-[weakSelf.table getFirst:3 rowsWhere:[StackBaseCondition columnWithName:@"id" isGreaterThan:@10] completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary *> *responseTable) {
+[weakSelf.table getFirst:3 rowsWhere:[StackBaseCondition columnWithName:@"id" isGreaterThan:@10] 
+completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary *> *responseTable) {
     
     for(NSDictionary *row in responseTable){
         
@@ -35,7 +36,8 @@
 
 **Example**
 ```objective-c
-[weakSelf.table getFirst:3 rowsWhere:[StackBaseCondition columnWithName:@"id" isGreaterThan:@10] startingAtRow:5 completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary *> *responseTable) {
+[weakSelf.table getFirst:3 rowsWhere:[StackBaseCondition columnWithName:@"id" isGreaterThan:@10] startingAtRow:5 
+completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary *> *responseTable) {
     
     for(NSDictionary *row in responseTable){
         
