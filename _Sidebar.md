@@ -34,6 +34,8 @@
 
 * [Deleting Rows](https://github.com/cmancushman/StackBase/wiki/Deleting-Rows)
 
+***
+
 **Conditions**
 
 * [Basic Conditions](https://github.com/cmancushman/StackBase/wiki/Basic-Conditions)
@@ -43,6 +45,8 @@
 * [Ordering Results](https://github.com/cmancushman/StackBase/wiki/Ordering-Results)
 
 * [Searching for Phrases (fulltext search)](https://github.com/cmancushman/StackBase/wiki/Ordering-Results)
+
+***
 
 **Proper Usage**
 
