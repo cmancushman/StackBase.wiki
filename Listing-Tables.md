@@ -7,7 +7,7 @@
 
 **Example**
 ```objective-c
-[StackBaseClient getNamesOfAllStackBaseTablesWithCompletionBlock:^(BOOL success, NSArray<NSString *> *tableNames) {
+[StackBaseClient getNamesOfAllStackBaseTablesWithCompletionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSString *> *tableNames) {
     
     if(success){
         
@@ -19,7 +19,7 @@
         
     }else{
         
-        NSLog(@"Error: Could not fetch tables");
+        NSLog(@"Operation Unsuccessful: %@", responseMessage);
         
     }
     
