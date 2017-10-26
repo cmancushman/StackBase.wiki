@@ -83,4 +83,4 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
 }];
 ```
 **Note** <br>
-When passing numeric values into conditions, the numbers must be formatted as NSNumbers or be prefixed with '@' in order to be processed by the backend.
+When passing numeric values into conditions, the numbers must be formatted as NSNumbers or prefixed with '@' in order to be processed by the backend.
