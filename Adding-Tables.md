@@ -1,12 +1,12 @@
 
-## Create a Table
+### Create a Table
 
-### Declaration
+**Declaration**
 ```objective-c
 +(void)createStackBaseTableWithName:(NSString *)name columns:(NSArray<StackBaseColumn *> *)columns withCompletionBlock:(StackBaseTableCompletion) compBlock;
 ```
 
-### Example
+**Example**
 
 ```objective-c
 [StackBaseClient createStackBaseTableWithName:@"TestTable" 
@@ -28,17 +28,17 @@ withCompletionBlock:^(BOOL success, NSString *responseMessage, StackBaseTable *t
 }];
 ```
 
-### Note
+**Note**
 Repeated calls of this method will connect to the existing table found in your database rather than overwriting it with a new one.
 
-## Connect to a Table
+### Connect to a Table
 
-### Declaration
+**Declaration**
 ```objective-c
 +(void)connectToStackBaseTableWithName:(NSString *)name withCompletionBlock:(StackBaseTableCompletion) compBlock;
 ```
 
-### Example
+**Example**
 ```objective-c
 [StackBaseClient connectToStackBaseTableWithName:@"TestTable" 
 withCompletionBlock:^(BOOL success, NSString *responseMessage, StackBaseTable *table) {
