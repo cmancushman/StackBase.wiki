@@ -39,7 +39,6 @@ In order to properly add a column, you must first instantiate an instance of Sta
 ```
 
 **Note on Date-Time Column**
-
 Date-Time columns are unique in that they accept a ```StackBaseDateTimeType``` parameter. This parameter affects the formatting of data the column accepts. There are five different types, and they affect data formatting as follows:
 
 ```StackBaseDateTimeTypeDATE``` accepts data in the format: 'YYYY-MM-DD'
@@ -79,5 +78,4 @@ It is important to understand that a date-time column will try to parse a format
 ```
 
 **Note**
-
 Columns can also be included when creating a new table. See ['Adding Tables.'](https://github.com/cmancushman/StackBase/wiki/Adding-Tables)
