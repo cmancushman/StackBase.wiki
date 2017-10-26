@@ -7,21 +7,21 @@
 
 **Example**
 ```objective-c
-    [StackBaseClient getNamesOfAllStackBaseTablesWithCompletionBlock:^(BOOL success, NSArray<NSString *> *tableNames) {
+[StackBaseClient getNamesOfAllStackBaseTablesWithCompletionBlock:^(BOOL success, NSArray<NSString *> *tableNames) {
+    
+    if(success){
         
-        if(success){
+        for(NSString *tableName in tableNames){
             
-            for(NSString *tableName in tableNames){
-                
-                NSLog(@"Table %ld: %@", [tableNames indexOfObject:tableName], tableName);
-                
-            }
-            
-        }else{
-            
-            NSLog(@"Error: Could not fetch tables");
+            NSLog(@"Table %ld: %@", [tableNames indexOfObject:tableName], tableName);
             
         }
         
-    }];
+    }else{
+        
+        NSLog(@"Error: Could not fetch tables");
+        
+    }
+    
+}];
 ```
