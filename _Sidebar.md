@@ -14,8 +14,17 @@
 
 * [Removing Tables](https://github.com/cmancushman/StackBase/wiki/Removing-Tables)
 
+***
 
-* [Managing Columns](https://github.com/cmancushman/StackBase/wiki/Managing-Columns)
+**Managing Columns**
+
+* [Adding Columns](https://github.com/cmancushman/StackBase/wiki/Adding-Columns)
+
+* [Column Groups](https://github.com/cmancushman/StackBase/wiki/Column-Groups)
+
+* [Removing Columns](https://github.com/cmancushman/StackBase/wiki/Retrieving-Columns)
+
+
 
 * [Managing Rows](https://github.com/cmancushman/StackBase/wiki/Managing-Rows)
 
