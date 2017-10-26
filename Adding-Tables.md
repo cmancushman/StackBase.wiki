@@ -1,4 +1,3 @@
-StackBase tables can be created and then connected to with two different methods.
 
 ## Create a Table
 
