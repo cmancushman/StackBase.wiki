@@ -6,7 +6,14 @@
 
 ***
 
-* [Managing Tables](https://github.com/cmancushman/StackBase/wiki/Managing-Tables)
+**Managing Tables**
+
+* [Adding Tables](https://github.com/cmancushman/StackBase/wiki/Adding-Tables)
+
+* [Listing Tables](https://github.com/cmancushman/StackBase/wiki/Listing-Tables)
+
+* [Removing Tables](https://github.com/cmancushman/StackBase/wiki/Removing-Tables)
+
 
 * [Managing Columns](https://github.com/cmancushman/StackBase/wiki/Managing-Columns)
 
