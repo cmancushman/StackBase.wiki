@@ -38,7 +38,7 @@ In order to properly add a column, you must first instantiate an instance of Sta
 [StackBaseColumn dateTimeColumnWithName:@"Date" type:StackBaseDateTimeTypeDATE];
 ```
 
-**Note on Date-Time Column**<br>
+**Note on Date-Time Columns**<br>
 Date-Time columns are unique in that they accept a ```StackBaseDateTimeType``` parameter. This parameter affects the formatting of data the column accepts. There are five different types, and they affect data formatting as follows:
 
 ```StackBaseDateTimeTypeDATE``` accepts data in the format: 'YYYY-MM-DD'
@@ -52,6 +52,8 @@ Date-Time columns are unique in that they accept a ```StackBaseDateTimeType``` p
 ```StackBaseDateTimeTypeTIMESTAMP``` does not accept data. Will automatically assign a value based on the exact time data is posted in the format: 'YYYY-MM-DD HH:MM:SS'
 
 It is important to understand that a date-time column will try to parse a formatted value out of whatever input it receives, even if that input does not follow the format it was assigned. However, a date-time column will always return data in the format it was assigned.
+
+***
 
 ### Add a Column to an Existing Table
 
