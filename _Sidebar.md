@@ -30,6 +30,8 @@
 
 * [Adding Rows](https://github.com/cmancushman/StackBase/wiki/Adding-Rows)
 
+* [Updating Rows](https://github.com/cmancushman/StackBase/wiki/Updating-Rows)
+
 * [Retrieving Rows](https://github.com/cmancushman/StackBase/wiki/Retrieving-Rows)
 
 * [Deleting Rows](https://github.com/cmancushman/StackBase/wiki/Deleting-Rows)
