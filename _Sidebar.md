@@ -1,13 +1,17 @@
-[Home](https://github.com/cmancushman/StackBase/wiki)
+**Intro**
 
-[Setup](https://github.com/cmancushman/StackBase/wiki/Setup)
+* [Home](https://github.com/cmancushman/StackBase/wiki)
 
-[Managing Tables](https://github.com/cmancushman/StackBase/wiki/Managing-Tables)
+* [Setup](https://github.com/cmancushman/StackBase/wiki/Setup)
 
-[Managing Columns](https://github.com/cmancushman/StackBase/wiki/Managing-Columns)
+***
 
-[Managing Rows](https://github.com/cmancushman/StackBase/wiki/Managing-Rows)
+* [Managing Tables](https://github.com/cmancushman/StackBase/wiki/Managing-Tables)
 
-[Conditions](https://github.com/cmancushman/StackBase/wiki/Conditions)
+* [Managing Columns](https://github.com/cmancushman/StackBase/wiki/Managing-Columns)
 
-[Keeping Things Quick](https://github.com/cmancushman/StackBase/wiki/Keeping-Things-Quick)
+* [Managing Rows](https://github.com/cmancushman/StackBase/wiki/Managing-Rows)
+
+* [Conditions](https://github.com/cmancushman/StackBase/wiki/Conditions)
+
+* [Keeping Things Quick](https://github.com/cmancushman/StackBase/wiki/Keeping-Things-Quick)
