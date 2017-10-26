@@ -2,6 +2,9 @@
 
 In order to properly add a column, you must first instantiate an instance of StackBaseColumn using one of its specialized constructors and then add that instance to the table using the table's ```addColumns:``` method. 
 
+***
+
+
 ### Instantiate Text Column
 
 **Declaration**
@@ -14,6 +17,9 @@ In order to properly add a column, you must first instantiate an instance of Sta
 [StackBaseColumn textColumnWithName:@"Name"];
 ```
 
+***
+
+
 ### Instantiate Numeric Column
 
 **Declaration**
@@ -25,6 +31,9 @@ In order to properly add a column, you must first instantiate an instance of Sta
 ```objective-c
 [StackBaseColumn numericColumnWithName:@"Number" shouldBeUnsigned:NO];
 ```
+
+***
+
 
 ### Instantiate Date-Time Column
 
