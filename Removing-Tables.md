@@ -7,8 +7,8 @@
 
 **Example**
 ```objective-c
-[StackBaseClient removeStackBaseTableWithName:@"TestTable" fromMySQLServerWithCompletionBlock:^(BOOL success, NSString *responseMessage) {
-    
+[StackBaseClient removeStackBaseTableWithName:@"TestTable" completionBlock:^(BOOL success, NSString *responseMessage) {
+
     if(success){
         
         NSLog(@"Deletion Successful.");
