@@ -1,6 +1,6 @@
 **Intro**
 
-* [Welcome](https://github.com/cmancushman/StackBase/wiki)
+* [Home](https://github.com/cmancushman/StackBase/wiki)
 
 * [Setup](https://github.com/cmancushman/StackBase/wiki/Setup)
 
