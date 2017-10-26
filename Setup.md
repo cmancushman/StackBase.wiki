@@ -1,3 +1,5 @@
+### Download
+
 - StackBase is available through CocoaPods. To install it, simply add the following line to your Podfile:
 ```ruby
 pod 'StackBase'
@@ -6,7 +8,10 @@ pod 'StackBase'
 
 - To use the [example project](https://github.com/cmancushman/StackBase.git), clone the repo or download it as a zip file. CocoaPods is not necessary.
 
-## API Keys
+***
+
+
+### API Keys
 
 Once you have properly installed StackBase, open up your main info.plist file. Add values for the following keys: Stackbase_API_KEY and StackBase_SECRET_KEY
 
