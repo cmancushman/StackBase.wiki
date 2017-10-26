@@ -23,5 +23,7 @@ completionBlock:^(BOOL success, NSString *responseMessage) {
 }];
 ```
 
-**Note** <br>
-Each dictionary's keys and values represent the column names and the data to be assigned to them, respectively. For each row created, the columns being assigned do not have to be the same. In the second row of the example, only the 'Name' column is fed data, while the other first given row assigns data to both 'Name' and 'Memo'
+**Notes** <br>
+- Each dictionary's keys and values represent the column names and the data to be assigned to them, respectively. For each row created, the columns being assigned do not have to be the same. In the second row of the example, only the 'Name' column is fed data, while the other first given row assigns data to both 'Name' and 'Memo.'
+
+- When passing numeric values into conditions, the numbers must be formatted as NSNumbers or be prefixed with '@' in order to be processed by the backend.
