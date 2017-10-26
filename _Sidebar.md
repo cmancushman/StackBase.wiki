@@ -1,4 +1,4 @@
-[Home](https://github.com/cmancushman/StackBase/wiki)
+<b>[Home](https://github.com/cmancushman/StackBase/wiki)</b>
 
 [Setup](https://github.com/cmancushman/StackBase/wiki/Setup)
 
