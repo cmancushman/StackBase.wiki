@@ -28,8 +28,10 @@ withCompletionBlock:^(BOOL success, NSString *responseMessage, StackBaseTable *t
 }];
 ```
 
-**Note**
+**Note**<br/>
 Repeated calls of this method will connect to the existing table found in your database rather than overwriting it with a new one.
+
+***
 
 ### Connect to a Table
 
