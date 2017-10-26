@@ -24,7 +24,7 @@ When an instance of StackBaseTable is created with the ['connectToStackBaseTable
 
 ***
 
-### Accessing All Columns
+### Accessing All Date-Time Columns
 
 ```objective-c
 -(NSArray<StackBaseColumn *> *)dateTypeColumns;
@@ -35,7 +35,7 @@ When an instance of StackBaseTable is created with the ['connectToStackBaseTable
 
 ***
 
-### Accessing All Columns
+### Accessing All Text Columns
 
 ```objective-c
 -(NSArray<StackBaseColumn *> *)textTypeColumns;
@@ -46,7 +46,7 @@ When an instance of StackBaseTable is created with the ['connectToStackBaseTable
 
 ***
 
-### Accessing All Columns
+### Accessing All Numeric Columns
 
 ```objective-c
 -(NSArray<StackBaseColumn *> *)numericTypeColumns;
