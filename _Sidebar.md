@@ -22,12 +22,28 @@
 
 * [Column Groups](https://github.com/cmancushman/StackBase/wiki/Column-Groups)
 
-* [Removing Columns](https://github.com/cmancushman/StackBase/wiki/Retrieving-Columns)
+* [Removing Columns](https://github.com/cmancushman/StackBase/wiki/Removing-Columns)
 
+***
 
+**Managing Rows**
 
-* [Managing Rows](https://github.com/cmancushman/StackBase/wiki/Managing-Rows)
+* [Adding Rows](https://github.com/cmancushman/StackBase/wiki/Adding-Rows)
 
-* [Conditions](https://github.com/cmancushman/StackBase/wiki/Conditions)
+* [Retrieving Rows](https://github.com/cmancushman/StackBase/wiki/Retrieving-Rows)
 
-* [Keeping Things Quick](https://github.com/cmancushman/StackBase/wiki/Keeping-Things-Quick)
+* [Deleting Rows](https://github.com/cmancushman/StackBase/wiki/Deleting-Rows)
+
+**Conditions**
+
+* [Basic Conditions](https://github.com/cmancushman/StackBase/wiki/Basic-Conditions)
+
+* [Combining Conditions](https://github.com/cmancushman/StackBase/wiki/Combining-Conditions)
+
+* [Ordering Results](https://github.com/cmancushman/StackBase/wiki/Ordering-Results)
+
+* [Searching for Phrases (fulltext search)](https://github.com/cmancushman/StackBase/wiki/Ordering-Results)
+
+**Proper Usage**
+
+* [Keeping Good Form](https://github.com/cmancushman/StackBase/wiki/Keeping-Good-Form)
