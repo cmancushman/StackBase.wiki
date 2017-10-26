@@ -1,3 +1,9 @@
+### Rows and Conditions
+
+When querying for rows, StackBaseCondition objects are often used to help refine results. To understand these better, [take a look at the docs for StackBaseCondition.](https://github.com/cmancushman/StackBase/wiki/Basic-Conditions)
+
+***
+
 ### Get First 'n' Rows
 
 **Declarations**
