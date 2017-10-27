@@ -4,43 +4,67 @@ Conditions, or instances of the StackBaseCondition class, are filters that refin
 
 *** 
 
-### Constructors of Rudimentary Conditions
-
-**Declarations**
-
-1. Condition that checks if column is equal to value (NSNumber or NSString) <br>
+### Condition that checks if column is equal to value (NSNumber or NSString)
+ 
+**Declaration**
 ```objective-c
 +(instancetype) columnWithName:(NSString *)columnName isEqualTo:(id)value;
 ```
 
-2. Condition that checks if column is not equal to value (NSNumber or NSString) <br>
+**Example**
+```objective-c
+//get the first 3 rows where column 'id' is equal to 10
+[weakSelf.table getFirst:3 
+rowsWhere:[StackBaseCondition columnWithName:@"id" isEqualTo:@10]  
+completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary *> *responseTable) {
+    
+    for(NSDictionary *row in responseTable){
+        
+        NSLog(@"row %ld: %@", ([responseTable indexOfObject:row] + 1), row);
+        
+    }
+    
+}];
+```
+
+***
+
+### Condition that checks if column is not equal to value (NSNumber or NSString)
+
+**Declaration**
 ```objective-c
 +(instancetype) columnWithName:(NSString *)columnName isNotEqualTo:(id)value;
 ```
-3. Condition that checks if column is greater than value (NSNumber only) <br>
+
+**Example**
+```objective-c
+//get the first 3 rows where column 'Name' is not equal to 'Jake'
+[weakSelf.table getFirst:3 
+rowsWhere:[StackBaseCondition columnWithName:@"Name" isNotEqualTo:@"Jake"]  
+completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary *> *responseTable) {
+    
+    for(NSDictionary *row in responseTable){
+        
+        NSLog(@"row %ld: %@", ([responseTable indexOfObject:row] + 1), row);
+        
+    }
+    
+}];
+```
+
+***
+
+### Condition that checks if column is greater than value (NSNumber only)
+
+**Declaration**
 ```objective-c
 +(instancetype) columnWithName:(NSString *)columnName isGreaterThan:(NSNumber *)value;
 ```
-4. Condition that checks if column is less than value (NSNumber only) <br>
-```objective-c
-+(instancetype) columnWithName:(NSString *)columnName isLessThan:(NSNumber *)value;
-```
-5. Condition that checks if column starts with value (NSString only) <br>
-```objective-c
-+(instancetype) columnWithName:(NSString *)columnName startsWith:(NSString *)value;
-```
-6. Condition that checks if column is equal to one of the values in the array (NSNumbers and NSStrings) <br>
-```objective-c
-+(instancetype) columnWithName:(NSString *)columnName matchesOneOfTheseValues:(NSArray *)values;
-```
-7. Condition that checks if column isn't equal to any of the values in the array (NSNumbers and NSStrings) <br>
-```objective-c
-+(instancetype) columnWithName:(NSString *)columnName doesNotMatchAnyOfTheseValues:(NSArray *)values;
-```
 
-**Examples**
+**Example**
 ```objective-c
-[weakSelf.table getFirst:3 
+//get the first 4 rows where column 'id' is greater than 10
+[weakSelf.table getFirst:4 
 rowsWhere:[StackBaseCondition columnWithName:@"id" isGreaterThan:@10]  
 completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary *> *responseTable) {
     
@@ -52,7 +76,44 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
     
 }];
 ```
+
+***
+
+### Condition that checks if column is less than value (NSNumber only)
+
+**Declaration**
 ```objective-c
++(instancetype) columnWithName:(NSString *)columnName isLessThan:(NSNumber *)value;
+```
+
+**Example**
+```objective-c
+//get the first 4 rows where column 'id' is less than 10
+[weakSelf.table getFirst:4 
+rowsWhere:[StackBaseCondition columnWithName:@"id" isLessThan:@10]  
+completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary *> *responseTable) {
+    
+    for(NSDictionary *row in responseTable){
+        
+        NSLog(@"row %ld: %@", ([responseTable indexOfObject:row] + 1), row);
+        
+    }
+    
+}];
+```
+
+***
+
+### Condition that checks if column starts with value (NSString only) 
+
+**Declaration**
+```objective-c
++(instancetype) columnWithName:(NSString *)columnName startsWith:(NSString *)value;
+```
+
+**Example**
+```objective-c
+//get the first 3 rows where the column 'Name' starts with the phrase 'Chri'
 [weakSelf.table getFirst:3 
 rowsWhere:[StackBaseCondition columnWithName:@"Name" startsWith:@"Chri"]  
 completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary *> *responseTable) {
@@ -65,7 +126,19 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
     
 }];
 ```
+
+***
+
+### Condition that checks if column is equal to one of the values in the array (NSNumbers and NSStrings) 
+
+**Declaration**
 ```objective-c
++(instancetype) columnWithName:(NSString *)columnName matchesOneOfTheseValues:(NSArray *)values;
+```
+
+**Example**
+```objective-c
+//get the first 3 rows where the column 'id' is equal to 1, 3, or 5
 [weakSelf.table getFirst:3 
 rowsWhere:[StackBaseCondition columnWithName:@"id" matchesOneOfTheseValues:@[@1, @3, @5]]  
 completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary *> *responseTable) {
@@ -78,9 +151,21 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
     
 }];
 ```
+
+***
+
+### Condition that checks if column isn't equal to any of the values in the array (NSNumbers and NSStrings)
+ 
+**Declaration**
 ```objective-c
++(instancetype) columnWithName:(NSString *)columnName doesNotMatchAnyOfTheseValues:(NSArray *)values;
+```
+
+**Example**
+```objective-c
+//get the first 3 rows where the column 'Name' isn't equal to 'Dave' or 'John'
 [weakSelf.table getFirst:3 
-rowsWhere:[StackBaseCondition columnWithName:@"id" doesNotMatchAnyOfTheseValues:@[@"Dave", @"John"]]  
+rowsWhere:[StackBaseCondition columnWithName:@"Name" doesNotMatchAnyOfTheseValues:@[@"Dave", @"John"]]  
 completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary *> *responseTable) {
     
     for(NSDictionary *row in responseTable){
@@ -91,5 +176,9 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
     
 }];
 ```
-**Note** <br>
+
+***
+
+### Note on Conditions
+
 When passing numeric values into rows (@"example_numeric_field" : @4) or conditions ([StackBaseCondition columnWithName:@"id" isEqualTo:@1]), the numbers must be formatted as NSNumbers or be prefixed with '@' in order to be processed by the backend.
