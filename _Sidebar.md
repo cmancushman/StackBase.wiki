@@ -51,6 +51,10 @@
 
 ***
 
-**Proper Usage**
+**Keeping Good Form**
 
-* [Keeping Good Form](https://github.com/cmancushman/StackBase/wiki/Keeping-Good-Form)
+* [Shortcuts](https://github.com/cmancushman/StackBase/wiki/Shortcuts)
+
+* [Clearing Your Indices](https://github.com/cmancushman/StackBase/wiki/Clearing-Your-Indices)
+
+* [Leaving Feedback](https://github.com/cmancushman/StackBase/wiki/Leaving-Feedback)
