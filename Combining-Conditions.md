@@ -64,3 +64,13 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
 
 **Note On Combining Conditions** <br>
 Although these methods exist, not all conditions can be combined. The ```conditionsAreMet:``` condition can be combined with other methods. However, the ```oneOfTheseConditionsAreMet:``` condition can never be combined with another condition. If it is, the resulting condition will return ```nil``` and a description of the problem will be logged. 
+
+To be clear, the following theoretical declaration would be okay:
+```objective-c
+[StackBaseCondition oneOfTheseConditionsAreMet:@[[StackBaseCondition conditionsAreMet:@[...]], otherCondition]];
+``` 
+
+This, on the other hand, would return a null value:
+```objective-c
+[StackBaseCondition conditionsAreMet:@[[StackBaseCondition oneOfTheseConditionsAreMet:@[...]], otherCondition]];
+``` 
