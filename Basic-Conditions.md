@@ -8,31 +8,32 @@ Conditions, or instances of the StackBaseCondition class, are filters that refin
 
 **Declarations**
 
-- Condition that checks if column is equal to value (NSNumber or NSString) 
+1. Condition that checks if column is equal to value (NSNumber or NSString) <br>
 ```objective-c
 +(instancetype) columnWithName:(NSString *)columnName isEqualTo:(id)value;
 ```
+
+2. Condition that checks if column is not equal to value (NSNumber or NSString) <br>
 ```objective-c
-//condition that checks if column is not equal to value (NSNumber or NSString) 
 +(instancetype) columnWithName:(NSString *)columnName isNotEqualTo:(id)value;
 ```
-3. Condition that checks if column is greater than value (NSNumber only) 
+3. Condition that checks if column is greater than value (NSNumber only) <br>
 ```objective-c
 +(instancetype) columnWithName:(NSString *)columnName isGreaterThan:(NSNumber *)value;
 ```
-4. Condition that checks if column is less than value (NSNumber only) 
+4. Condition that checks if column is less than value (NSNumber only) <br>
 ```objective-c
 +(instancetype) columnWithName:(NSString *)columnName isLessThan:(NSNumber *)value;
 ```
-5. Condition that checks if column starts with value (NSString only) 
+5. Condition that checks if column starts with value (NSString only) <br>
 ```objective-c
 +(instancetype) columnWithName:(NSString *)columnName startsWith:(NSString *)value;
 ```
-6. Condition that checks if column is equal to one of the values in the array (NSNumbers and NSStrings) 
+6. Condition that checks if column is equal to one of the values in the array (NSNumbers and NSStrings) <br>
 ```objective-c
 +(instancetype) columnWithName:(NSString *)columnName matchesOneOfTheseValues:(NSArray *)values;
 ```
-6. Condition that checks if column isn't equal to any of the values in the array (NSNumbers and NSStrings) 
+7. Condition that checks if column isn't equal to any of the values in the array (NSNumbers and NSStrings) <br>
 ```objective-c
 +(instancetype) columnWithName:(NSString *)columnName doesNotMatchAnyOfTheseValues:(NSArray *)values;
 ```
