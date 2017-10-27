@@ -8,12 +8,12 @@ Conditions, or instances of the StackBaseCondition class, are filters that refin
 
 **Declarations**
 
-1. Condition that checks if column is equal to value (NSNumber or NSString) 
+- Condition that checks if column is equal to value (NSNumber or NSString) 
 ```objective-c
 +(instancetype) columnWithName:(NSString *)columnName isEqualTo:(id)value;
 ```
-2. Condition that checks if column is not equal to value (NSNumber or NSString) 
 ```objective-c
+//condition that checks if column is not equal to value (NSNumber or NSString) 
 +(instancetype) columnWithName:(NSString *)columnName isNotEqualTo:(id)value;
 ```
 3. Condition that checks if column is greater than value (NSNumber only) 
