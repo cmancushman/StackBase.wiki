@@ -29,7 +29,7 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
 
 ***
 
-### Condition That Checks if Column is Equal to Value (NSString)
+### Condition That Checks if Given Columns Contain Matches to a Phrase (NSString) While Also Excluding Results That Contain Key Phrases (NSStrings)
  
 **Declaration**
 ```objective-c
@@ -57,4 +57,4 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
 ### Note on Searching for Phrases
 
 - When passing numeric values into rows (@"example_numeric_field" : @4) or conditions ([StackBaseCondition columnWithName:@"id" isEqualTo:@1]), the numbers must be formatted as NSNumbers or be prefixed with '@' in order to be processed by the backend.
-- When using ```columnsWithNames: matchPhrase: butDoNotContainPhrases:``` if you have a very small number of rows you may not see results exclude the desired phrases. This is because the algorithm behind it favors returning at least a few results over following the rule perfectly. 
+- When using ```columnsWithNames: matchPhrase: butDoNotContainPhrases:``` if you have a very small number of rows you may not see results exclude the desired phrases. This is because the algorithm behind it favors returning at least a few results over following the rule perfectly. However, it will always return the rows that fit the algorithm best first.
