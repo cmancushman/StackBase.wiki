@@ -42,11 +42,12 @@
 
 * [Basic Conditions](https://github.com/cmancushman/StackBase/wiki/Basic-Conditions)
 
+* [Searching for Phrases (fulltext search)](https://github.com/cmancushman/StackBase/wiki/Ordering-Results)
+
 * [Combining Conditions](https://github.com/cmancushman/StackBase/wiki/Combining-Conditions)
 
 * [Ordering Results](https://github.com/cmancushman/StackBase/wiki/Ordering-Results)
 
-* [Searching for Phrases (fulltext search)](https://github.com/cmancushman/StackBase/wiki/Ordering-Results)
 
 ***
 
