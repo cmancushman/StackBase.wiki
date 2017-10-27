@@ -4,7 +4,7 @@ Conditions, or instances of the StackBaseCondition class, are filters that refin
 
 *** 
 
-### Condition that checks if column is equal to value (NSNumber or NSString)
+### Condition That Checks if Column is Equal to Value (NSNumber or NSString)
  
 **Declaration**
 ```objective-c
@@ -29,7 +29,7 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
 
 ***
 
-### Condition that checks if column is not equal to value (NSNumber or NSString)
+### Condition That Checks if Column is not Equal to Value (NSNumber or NSString)
 
 **Declaration**
 ```objective-c
@@ -54,7 +54,7 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
 
 ***
 
-### Condition that checks if column is greater than value (NSNumber only)
+### Condition That Checks if Column is Greater Than Value (NSNumber only)
 
 **Declaration**
 ```objective-c
@@ -79,7 +79,7 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
 
 ***
 
-### Condition that checks if column is less than value (NSNumber only)
+### Condition That Checks if Column is Less Than Value (NSNumber only)
 
 **Declaration**
 ```objective-c
@@ -104,7 +104,7 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
 
 ***
 
-### Condition that checks if column starts with value (NSString only) 
+### Condition That Checks if Column Starts With Value (NSString only) 
 
 **Declaration**
 ```objective-c
@@ -129,7 +129,7 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
 
 ***
 
-### Condition that checks if column is equal to one of the values in the array (NSNumbers and NSStrings) 
+### Condition That Checks if an Array Contains Column (NSNumbers and NSStrings) 
 
 **Declaration**
 ```objective-c
@@ -154,7 +154,7 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
 
 ***
 
-### Condition that checks if column isn't equal to any of the values in the array (NSNumbers and NSStrings)
+### Condition That Checks if an Array Doesn't Contain Column (NSNumbers and NSStrings)
  
 **Declaration**
 ```objective-c
