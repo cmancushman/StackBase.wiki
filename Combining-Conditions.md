@@ -62,7 +62,7 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
 
 ***
 
-**Note On Combining Conditions** <br>
+### Note On Combining Conditions
 Although these methods exist, not all conditions can be combined. The ```conditionsAreMet:``` condition can be combined with other methods. However, the ```oneOfTheseConditionsAreMet:``` condition can never be combined with another condition. If it is, the resulting condition will return ```nil``` and a description of the problem will be logged. 
 
 To be clear, the following theoretical declaration would be okay:
