@@ -13,7 +13,7 @@ Search conditions are used to find rows where one or more fields match a given p
 
 **Example**
 ```objective-c
-//get the first 3 rows where column 'Name' matches the phrase 'Matt.' Example matches include 'James,' 'James Ferguson,' and 'Matt James.'
+//get the first 3 rows where column 'Name' contains matches for the phrase 'Matt.' Example matches include 'James,' 'James Ferguson,' and 'Matt James.'
 [weakSelf.table getFirst:3 
 rowsWhere:[StackBaseCondition columnsWithNames:[@"Name"] matchPhrase:@"James"]  
 completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary *> *responseTable) {
@@ -38,7 +38,7 @@ completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary 
 
 **Example**
 ```objective-c
-//get the first 3 rows where column 'Model' matches the phrase 'truck' but does not include the words 'red' or 'green.' Example matches include 'Ford truck,' and 'Blue Toyota Truck,' but do not include 'green Ford truck' or 'red Honda truck.'
+//get the first 3 rows where column 'Model' contains matches for the phrase 'truck' but does not include the words 'red' or 'green.' Example matches include 'Ford truck,' and 'Blue Toyota Truck,' but do not include 'green Ford truck' or 'red Honda truck.'
 [weakSelf.table getFirst:3 
 rowsWhere:[StackBaseCondition columnsWithNames:[@"Model"] matchPhrase:@"truck" butDoNotContainPhrases:@["red", "green"]]  
 completionBlock:^(BOOL success, NSString *responseMessage, NSArray<NSDictionary *> *responseTable) {
