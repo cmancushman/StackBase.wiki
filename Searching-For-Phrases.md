@@ -2,6 +2,8 @@
 
 Search conditions are used to find rows where one or more fields match a given phrase. For example, by using a search we could find rows in which a column named 'Memo' matches the phrase 'gate five,' or in other words 'Memo' contains a phrase that is close enough to 'gate five.' We could also find rows in which a column called 'Model' matches the phrase 'truck' but excludes the word 'red,' if we wanted to retrieve truck models that don't include red trucks.
 
+***
+
 ### Condition That Checks if Given Columns Contain Matches to a Phrase (NSString)
  
 **Declaration**
