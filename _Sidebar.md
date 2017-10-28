@@ -48,13 +48,12 @@
 
 * [Ordering Results](https://github.com/cmancushman/StackBase/wiki/Ordering-Results)
 
+* [Clearing Your Indexes](https://github.com/cmancushman/StackBase/wiki/Clearing-Your-Indexes)
 
 ***
 
-**Keeping Good Form**
-
-* [Shortcuts](https://github.com/cmancushman/StackBase/wiki/Shortcuts)
-
-* [Clearing Your Indexes](https://github.com/cmancushman/StackBase/wiki/Clearing-Your-Indexes)
+**Going Forward**
 
 * [Leaving Feedback](https://github.com/cmancushman/StackBase/wiki/Leaving-Feedback)
+
+* [Mission](https://github.com/cmancushman/StackBase/wiki/Mission)
