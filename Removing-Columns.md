@@ -9,7 +9,7 @@
 
 **Examples**
 ```objective-c
-[self.table removeColumns:[self.table textTypeColumns] completionBlock:^(BOOL success, NSString *responseMessage) {
+[weakSelf.table removeColumns:[weakSelf.table textTypeColumns] completionBlock:^(BOOL success, NSString *responseMessage) {
     
     if(success){
         
@@ -24,7 +24,7 @@
 }];
 ```
 ```objective-c
-[self.table removeColumnsWithNames:[self.table numericTypeColumnNames] completionBlock:^(BOOL success, NSString *responseMessage) {
+[weakSelf.table removeColumnsWithNames:[weakSelf.table numericTypeColumnNames] completionBlock:^(BOOL success, NSString *responseMessage) {
     
     if(success){
         
