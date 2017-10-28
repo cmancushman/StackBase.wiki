@@ -55,6 +55,6 @@
 
 * [Shortcuts](https://github.com/cmancushman/StackBase/wiki/Shortcuts)
 
-* [Clearing Your Indices](https://github.com/cmancushman/StackBase/wiki/Clearing-Your-Indices)
+* [Clearing Your Indexes](https://github.com/cmancushman/StackBase/wiki/Clearing-Your-Indexes)
 
 * [Leaving Feedback](https://github.com/cmancushman/StackBase/wiki/Leaving-Feedback)
