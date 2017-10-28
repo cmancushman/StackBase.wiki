@@ -1,6 +1,6 @@
 ### Have an Issue?
 
-If you are experiencing problems with your client, do not hesitate to post it in the [Issues column](https://github.com/cmancushman/StackBase/issues).
+If you are experiencing problems with your client, do not hesitate to post it in the [Issues column](https://github.com/cmancushman/StackBase/issues). I'll get to answering it as soon as possible.
 
 ***
 
