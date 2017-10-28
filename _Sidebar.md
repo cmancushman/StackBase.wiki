@@ -58,4 +58,4 @@
 
 * [Mission](https://github.com/cmancushman/StackBase/wiki/Mission)
 
- [Contributors](https://github.com/cmancushman/StackBase/wiki/Contributors)
+* [Contributors](https://github.com/cmancushman/StackBase/wiki/Contributors)
