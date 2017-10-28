@@ -73,7 +73,7 @@ It is important to understand that a date-time column will try to parse a format
 
 **Example**
 ```objective-c
-[self.table addColumns:@[[StackBaseColumn textColumnWithName:@"Name"]] completionBlock:^(BOOL success, NSString *responseMessage) {
+[weakSelf.table addColumns:@[[StackBaseColumn textColumnWithName:@"Name"]] completionBlock:^(BOOL success, NSString *responseMessage) {
     
     if(success){
         
