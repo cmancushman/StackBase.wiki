@@ -1,7 +1,7 @@
 ### Chris Cushman
 
-University of Richmond
+- University of Richmond
 
-From Tucson, Arizona
+- From Tucson, Arizona
 
-christopher.cushman@richmond.edu
+- christopher.cushman@richmond.edu
