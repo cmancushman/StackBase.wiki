@@ -27,7 +27,7 @@ The accessor methods StackBaseTable provides
 
 **Example**
 ```objective-c
-NSArray *allColumns = [self.table allColumns];
+NSArray *allColumns = [weakSelf.table allColumns];
 ```
 
 ***
@@ -44,7 +44,7 @@ NSArray *allColumns = [self.table allColumns];
 
 **Example**
 ```objective-c
-NSArray *dateTimeColumns = [self.table dateTypeColumns];
+NSArray *dateTimeColumns = [weakSelf.table dateTypeColumns];
 ```
 
 ***
@@ -61,7 +61,7 @@ NSArray *dateTimeColumns = [self.table dateTypeColumns];
 
 **Example**
 ```objective-c
-NSArray *textColumns = [self.table textTypeColumns];
+NSArray *textColumns = [weakSelf.table textTypeColumns];
 ```
 
 ***
@@ -78,7 +78,7 @@ NSArray *textColumns = [self.table textTypeColumns];
 
 **Example**
 ```objective-c
-NSArray *numericColumns = [self.table numericTypeColumns];
+NSArray *numericColumns = [weakSelf.table numericTypeColumns];
 ```
 
 ***
@@ -92,7 +92,7 @@ NSArray *numericColumns = [self.table numericTypeColumns];
 
 **Example**
 ```objective-c
-if([self.table columnExistsWithName:@"Name"]){
+if([weakSelf.table columnExistsWithName:@"Name"]){
     
     NSLog(@"Column Exists!");
     
