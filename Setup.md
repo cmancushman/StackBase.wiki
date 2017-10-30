@@ -4,7 +4,7 @@
 ```ruby
 pod 'StackBase'
 ```
-- If you do not wish to use CocoaPods, you can download the framework [directly](https://github.com/cmancushman/StackBaseFramework/blob/master/StackBase.zip). Simply unzip the file and add the derived .framework file to your project.
+- If you do not wish to use CocoaPods, you can download the framework [directly](https://github.com/cmancushman/StackBase/blob/master/StackBase.zip). Simply unzip the file and add the derived .framework file to your project.
 
 - To use the [example project](https://github.com/cmancushman/StackBase.git), clone the repo or download it as a zip file. CocoaPods is not necessary.
 
